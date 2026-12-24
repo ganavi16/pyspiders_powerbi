@@ -1,0 +1,13 @@
+# Power BI temp / local
+*.pbi*
+!*.pbix
+.pbi/
+**/localSettings.json
+# Python / OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+# Raw source data (download separately)
+data/raw/
+DataCo_SupplyChain_Dataset.csv
